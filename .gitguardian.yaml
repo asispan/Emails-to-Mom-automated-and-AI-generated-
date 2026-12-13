@@ -1,0 +1,9 @@
+# GitGuardian / ggshield config — https://docs.gitguardian.com/ggshield-docs/reference/gitguardian-yaml
+version: 2
+secret:
+  ignored_paths:
+    - "**/node_modules/**"
+    - "**/dist/**"
+    - "**/build/**"
+  # Add false positives by SHA (from ggshield output), never the raw secret:
+  ignored_matches: []

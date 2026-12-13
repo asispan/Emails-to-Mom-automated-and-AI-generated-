@@ -1,0 +1,15 @@
+{
+  "strictness": 2,
+  "commentTypes": [
+    "logic",
+    "syntax"
+  ],
+  "autoReview": [
+    "open",
+    "push"
+  ],
+  "ignorePatterns": "**/*.lock\npackage-lock.json\npnpm-lock.yaml\nyarn.lock\n**/dist/**\n**/build/**\n**/*.min.js\n**/generated/**",
+  "excludeAuthors": [
+    "dependabot[bot]"
+  ]
+}
